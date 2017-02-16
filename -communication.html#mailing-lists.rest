@@ -1,3 +1,7 @@
+DRAFT
+-----
+Source: https://cpython-devguide.readthedocs.io/communication.html#mailing-lists
+
 Mailing Lists
 -------------
 

@@ -1,0 +1,36 @@
+Mailing Lists
+-------------
+
+Python has a number of mailing lists to cover different topics and regional locations. Please check which mailing list you would like to send to based on waht you are trying to accomplish. Some of the main lists are below.
+
+- Python-dev_ is the primary mailing list for discussions about Python's development. The list is open to the public and is subscribed to by all core developers plus many people simply interested in following Python's development. Discussion is focused on issues related to Python's development, such as how to handle a specific issue, a PEP, etc.:: *Ideas about new functionality are not intended for this list, but can be sent to python-ideas_. Technical support questions are also not intended for this list, but can be sent to python-list_ or python-help_.*
+
+- Python-list_ and Tutor_ are for general Python questions, in addition to similar resources, such as StackOverflow_ or the ``#python`` IRC channel on Freenode_.
+
+- Python-ideas_ is a mailing list open to the public to discuss ideas on changing Python. New ideas sometimes get redirected here.
+
+- Python-list_ is a mailing list where people post new ideas to gather community opinion before heading to Python-ideas_. The list is also sometimes known as comp.lang.python, the name of the newsgroup it mirrors (it is also known by the abbreviation c.l.py).
+
+- Python-committers_ is a private mailing list for core developers (the archives are publicly available). If something only affects core developers (e.g., the tree is frozen for commits, etc.), it is discussed here instead of Python-dev_ to keep traffic down on the latter.
+
+- Python-checkins_ sends out an email for every commit to Python's various repositories from https://github.com/python/cpython. All core developers subscribe to this list and are known to reply to these emails to make comments about various issues they catch in the commit. Replies get redirected to Python-dev_.
+
+There are two mailing lists related to issues found on the `Issue tracker`_:
+
+- New-bugs-announce_ is mailing list that sends an email when a new issue is open.
+- Python-bugs-list_ is mailing list that sends an email for all changes made to any issue.
+
+A complete list of Python mailing lists can be found at http://mail.python.org. Most lists are also mirrored at http://news.gmane.org/ and can be read and posted to in various ways, including via web browsers, NNTP newsreaders, and RSS feed readers.
+
+.. _issue tracker: http://bugs.python.org
+.. _new-bugs-announce: http://mail.python.org/mailman/listinfo/new-bugs-announce
+.. _python-bugs-list: http://mail.python.org/mailman/listinfo/python-bugs-list
+.. _python-checkins: http://mail.python.org/mailman/listinfo/python-checkins
+.. _python-committers: http://mail.python.org/mailman/listinfo/python-committers
+.. _python-dev: http://mail.python.org/mailman/listinfo/python-dev
+.. _python-help: http://mail.python.org/mailman/listinfo/python-help
+.. _python-ideas: http://mail.python.org/mailman/listinfo/python-ideas
+.. _python-list: http://mail.python.org/mailman/listinfo/python-list
+.. _tutor: http://mail.python.org/mailman/listinfo/tutor
+.. _StackOverflow: http://stackoverflow.com/
+.. _Freenode: http://freenode.net/

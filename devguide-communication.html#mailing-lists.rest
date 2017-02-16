@@ -4,8 +4,7 @@ Source: https://cpython-devguide.readthedocs.io/communication.html#mailing-lists
 
 Mailing Lists
 -------------
-
-Python has a number of mailing lists to cover different topics and regional locations. Please check which mailing list you would like to send to based on waht you are trying to accomplish. Some of the main lists are below.
+Python has a number of mailing lists that cover different topics and locations around the global. Before joining a mailing list, please check to see which list fits your needs and what you are trying to accomplish. Some commonly-used lists are described below.
 
 - Python-dev_ is the primary mailing list for discussions about Python's development. The list is open to the public and is subscribed to by all core developers plus many people simply interested in following Python's development. Discussion is focused on issues related to Python's development, such as how to handle a specific issue, a PEP, etc.:: *Ideas about new functionality are not intended for this list, but can be sent to python-ideas_. Technical support questions are also not intended for this list, but can be sent to python-list_ or python-help_.*
 
